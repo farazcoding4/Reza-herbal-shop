@@ -1,0 +1,233 @@
+.navbar {
+    width: 100%;
+    height: 120px;
+    background-color: black;
+    border-bottom: 1px solid seashell;
+    padding-left: 10px;
+    position: fixed;
+    z-index: 10;
+    margin-top: 0;
+}
+body {
+    background-color: black;
+    font-family: Helvetica;
+    font-size: 22px;
+    color: seashell;
+    opacity: 0.9;
+}
+.navbar_menu {
+    float: right;
+    margin-left: 10px;
+    margin-right:10px;
+    font-family: 'Lalezar';
+}
+.mission_container {
+    display: flex;
+    justify-content: center;
+    height: 700px;
+    align-items: center;
+}
+
+.mission_div {
+    width: 1200px;
+    height: 50px;
+    background-color: black;
+}
+.mission_content {
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    text-align: center;
+}
+.mission_content h4 {
+    font-family: 'Lalezar';
+    font-size: 2rem;
+}
+.mission_background {
+    z-index: 5;
+}
+main {
+    padding-top: 0px;
+    position: relative;
+    top: 69px;
+    z-index: 5;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+.logo {
+    position: relative;
+    top: 10px;
+    max-width: 130px;
+    max-height: 100px;
+  }
+.navbar_menu {
+    position: relative;
+    top: 40px;
+    margin-left: 7%;
+    margin-right: 3%;
+}
+.middle_container{
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+.middle_container h2{
+    font-family: 'Lalezar';
+    font-size: 3rem;
+}
+.middle_container_2 {
+    display: flex;
+    justify-content: center;
+    flex-flow: wrap;
+}
+.middle_container_photo{
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: center;
+}
+.middle_container_photo img {
+    width: 270px;
+    height: 200px;
+}
+.middle_container_photo h4 {
+    font-family: 'Lalezar';
+}
+.blackbox {
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+    opacity: 1;
+}
+.blackbox h3 {
+    font-family: 'Lalezar';
+}
+.end_title {
+    font-size: 22px;
+    font-family: Helvetica;
+}
+.contact_container {
+    height: 200px;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+.footer{
+    padding-left: 20px;
+    height: 50px;
+    width: 100%;
+}
+html,body{
+    overflow-x: hidden;
+  }
+.middle_container_photo img {
+    max-height: 200px;
+    max-width: 300px;
+}
+.end_container_title {
+    text-align: center;
+
+}
+@media only screen and (min-width: 1024px) {
+     .end_container_photo {
+        background-image: url("Background_2.jpeg"); /* path to your image */
+        background-size: cover;                 /* scales image to cover container */
+        background-position: center;            /* centers the image */
+        background-repeat: no-repeat;
+        width: 1200px;
+        height: 565px;
+        margin: auto;
+        margin-top: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .end_container_title {
+        text-align:center; 
+        position: relative;
+        bottom: 20px;
+        font-family: 'Lalezar';
+        font-size: 3rem;
+    }
+    .mission_content h4 {
+        position: relative; 
+        top: 20px;
+    }
+    .middle_container h2 {
+        margin-top: 80px;
+    }
+    .middle_container h4 {
+        margin-top: 20px;
+    }
+}
+@media only screen and (max-width: 1024px) and (min-width: 560px){
+    .end_container_photo {
+        background-image: url("img-locations-background.jpg");
+        background-size: cover;       /* Makes image expand to cover the whole container */
+        background-repeat: no-repeat; /* Prevents tiling */
+        background-position: center;  /* Keeps it centered */
+        display: flex;
+        flex-flow: wrap;
+        justify-content: center;
+    }
+    .mission_content h4 {
+        position: relative; 
+        top: 12px;
+    }
+    .middle_container h2 {
+        margin-top: 20px;
+    }
+    .middle_container h4 {
+
+    }
+    .end_container_title {
+    font-family: 'Lalezar';
+    font-size: 3rem;
+    position: relative;
+    bottom: 30px;
+}
+    .mission_content h4 {
+    line-height: 35px;
+    }
+}
+@media only screen and (max-width: 560px){
+    .end_container_photo {
+        background-image: url("Background_2.jpeg");
+        background-size: cover;       /* Makes image expand to cover the whole container */
+        background-repeat: no-repeat; /* Prevents tiling */
+        background-position: center;  /* Keeps it centered */
+        display: flex;
+        flex-flow: wrap;
+        justify-content: center;
+    } 
+    .navbar_menu {
+        font-size: 14px;
+        margin-top: 5px;
+    }
+    .logo {
+        width: 100px;
+    }
+    .mission_content h4 {
+        line-height: 33px;
+
+    }
+    .end_container_title {
+        font-family: 'Lalezar';
+        font-size: 3rem;
+        position: relative;
+        bottom: 30px;
+    }
+
+}
